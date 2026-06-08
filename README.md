@@ -1,4 +1,4 @@
-### Hi there, I'm Sun Xiaoliang 👋
+### Hi there, I'm sxl 👋
 
 I am an **AI Interaction Architect**, focusing on the cognitive bottlenecks of Large Language Models (LLMs) in long-horizon tasks. 
 
