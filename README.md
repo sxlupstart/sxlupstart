@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there, I'm Sun Xiaoliang 👋
 
-<!--
-**sxlupstart/sxlupstart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **AI Interaction Architect**, focusing on the cognitive bottlenecks of Large Language Models (LLMs) in long-horizon tasks. 
 
-Here are some ideas to get you started:
+🔭 **What I'm working on:**
+I initiated the **TACP (Temporal Alignment & Causal Tracing Protocol)**. 
+It's a lightweight metadata protocol designed to solve Context Drift, Temporal Hallucination, and Causal Loss in stateless AI agents using 3D spatiotemporal coordinates (H-Axis, C-Axis, Δ-Axis).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔗 **Check out my core project:**
+- 📜 **TACP Protocol Repository**: [sxlupstart/TACP-Protocol](https://github.com/sxlupstart/TACP-Protocol)
+- 📄 **Whitepapers**: [Living 3D Timeline & Causal Knowledge Graph](https://github.com/sxlupstart/TACP-Protocol/tree/main/Whitepaper)
+
+💡 **Philosophy:**
+We don't need heavier models; we need smarter metadata. Ending AI amnesia through causal memory engineering.
