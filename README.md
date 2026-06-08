@@ -1,3 +1,16 @@
+
+/*
+ * TACP Protocol (Temporal Alignment & Causal Tracing Protocol)
+ * 
+ * Author: Xiaoliang Sun (遁君)
+ * Date: 2026-06-08
+ * License: MIT / Apache 2.0
+ * 
+ * "Solving Context Drift and Temporal Hallucination in LLMs."
+ */
+
+
+
 ### Hi there, I'm sxl 👋
 
 I am an **AI Interaction Architect**, focusing on the cognitive bottlenecks of Large Language Models (LLMs) in long-horizon tasks. 
